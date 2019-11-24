@@ -11,3 +11,9 @@
 
 ## Extending Connect Five
 
+### There are a number of ways you can extend Connect Five to enhance existing features or to create a more personalized user experience. 
+### Option 1: Change the GUI color palette
+* You can do this by changing the global variables that represent the current board colors.
+* Change the rgb code (the 3 numbers in the bracket that are stored in the current global variables) to the color you'd like. 
+* To find the code for your desired color, Google "[Your desired color] rgb code"
+* Set the global variable to the new code
