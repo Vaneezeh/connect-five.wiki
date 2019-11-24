@@ -15,5 +15,12 @@
 ### Option 1: Change the GUI color palette
 * You can do this by changing the global variables that represent the current board colors.
 * Change the rgb code (the 3 numbers in the bracket that are stored in the current global variables) to the color you'd like. 
-* To find the code for your desired color, Google "[Your desired color] rgb code"
-* Set the global variable to the new code
+* To find the code for your desired color, Google "[Your desired color] rgb code".
+* Set the global variable to the new code.
+### Option 2: Change the board size
+* You can do this by changing the global variables that represent the current row and column count. 
+* Edit the user prompts to reflect the new changes you've made in line 92 and line 104 in the Connect 5 Project.py file
+### Option 3: Add an AI player
+* You can add an AI player by following the instructions on Towards Data Science, a popular blog that walks through the logic behind creating a Connect Four AI
+* Modify [the instructions](https://towardsdatascience.com/creating-the-perfect-connect-four-ai-bot-c165115557b0) to adapt to Connect Five
+
