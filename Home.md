@@ -26,6 +26,10 @@
 * Editing the win condition in such a way that it dynamically reflects/adjusts to the user's chosen row/column dimensions. 
 ### Option 3: Implement an AI opponent
 * You can add an AI player by following the instructions on Towards Data Science, a popular blog that walks through the logic behind creating a Connect Four AI.
-* Using minimax algorithms are a common way for AI opponents to choose the best possible token dropping combination to win in any possible game state and can aid in implementing an AI with escalating difficulty. (More details in https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-3-tic-tac-toe-ai-finding-optimal-move/)
+* Using [minimax algorithms](https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-3-tic-tac-toe-ai-finding-optimal-move/) are a common way for AI opponents to choose the best possible token dropping combination to win in any possible game state and can aid in implementing an AI with escalating difficulty. 
 * Modify [the instructions](https://towardsdatascience.com/creating-the-perfect-connect-four-ai-bot-c165115557b0) to adapt to Connect Five.
+### Option 4: Add token falling animations
+* You can animate tokens falling using built in pygame modules.
+* More details [here](https://loctv.wordpress.com/2016/10/12/simple-animation-in-pygame/)
+
 
