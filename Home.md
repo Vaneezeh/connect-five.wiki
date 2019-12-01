@@ -24,6 +24,8 @@
 * You can do this by changing the global variables that represent the current row and column count. 
 * Edit the user prompts to reflect the new changes you've made in line 92 and line 104 in the Connect 5 Project.py file
 * Editing the win condition in such a way that it dynamically reflects/adjusts to the user's chosen row/column dimensions. 
-### Option 3: Implement an AI opponent with an escalating difficulty
+### Option 3: Implement an AI opponent
 * You can add an AI player by following the instructions on Towards Data Science, a popular blog that walks through the logic behind creating a Connect Four AI.
+* Using minimax algorithms are a common way for AI opponents to choose the best possible token dropping combination to win in any possible game state and can aid in implementing an AI with escalating difficulty. (More details in https://www.geeksforgeeks.org/minimax-algorithm-in-game-theory-set-3-tic-tac-toe-ai-finding-optimal-move/)
 * Modify [the instructions](https://towardsdatascience.com/creating-the-perfect-connect-four-ai-bot-c165115557b0) to adapt to Connect Five.
+
