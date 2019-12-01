@@ -7,8 +7,8 @@
 
 ## Directory Structure
 
-**_Connect 5 Project 5.py_** contains python source code. 
-**_LICENSE_** is a text file containing the game's license. 
+* **_Connect 5 Project 5.py_** contains python source code. 
+* **_LICENSE_** is a text file containing the game's license. 
 
 ## Major Classes and Methods
 
