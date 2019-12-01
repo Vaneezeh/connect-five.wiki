@@ -7,6 +7,9 @@
 
 ## Directory Structure
 
+**_Connect 5 Project 5.py_** contains python source code. 
+**_LICENSE_** is a text file containing the game's license. 
+
 ## Major Classes and Methods
 
 ## Extending Connect Five
@@ -20,7 +23,7 @@
 ### Option 2: Change the board size
 * You can do this by changing the global variables that represent the current row and column count. 
 * Edit the user prompts to reflect the new changes you've made in line 92 and line 104 in the Connect 5 Project.py file
-### Option 3: Add an AI player
+* Editing the win condition in such a way that it dynamically reflects/adjusts to the user's chosen row/column dimensions. 
+### Option 3: Implement an AI opponent with an escalating difficulty
 * You can add an AI player by following the instructions on Towards Data Science, a popular blog that walks through the logic behind creating a Connect Four AI.
 * Modify [the instructions](https://towardsdatascience.com/creating-the-perfect-connect-four-ai-bot-c165115557b0) to adapt to Connect Five.
-
