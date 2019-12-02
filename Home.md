@@ -1,4 +1,4 @@
-###  Welcome to the Connect Five wiki!
+###  Welcome to the Connect Five Wiki!
 
 ## Navigation
 ### [1. Directory Structure](https://github.com/Vaneezeh/connect-five/wiki#directory-structure)
