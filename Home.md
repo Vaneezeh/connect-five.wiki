@@ -12,25 +12,25 @@
 
 ## Major Classes and Methods
 
-The create_board method:
+The `create_board` method:
 * Creates the board (9x10 grid) for the players to play on. 
    
-The drop_token method:
+The `drop_token` method:
 * Drop the token at the row and col position the player chooses.
   
-The is_valid_column method:
+The `is_valid_column` method:
 * Check to see if the spot the player chose is empty or not.
    
-The get_first_empty_row method:
+The `get_first_empty_row` method:
 * Return the digit of the first empty row in the col the player chose to drop their token.
 
-The print_board method:
+The `print_board` method:
 * Print the board at its current position.
  
-The won method:
+The `won` method:
 * Checks to see if the player has 5 tokens in a row or not.
 
-The main class:
+The `main` class:
 * Allows players to alternate turns, and uses above methods to check if the win condition (5 tokens in a row) is achieved.
 
 ## Extending Connect Five
